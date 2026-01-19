@@ -1,0 +1,53 @@
+# ---------------------------------------------------
+#   PULSAR MARK11 — Git Ignore (HORIZON Standard)
+# ---------------------------------------------------
+
+.venv/
+__pycache__/
+.pytest_cache/
+
+# MetaTrader build files
+*.ex5
+*.ex4
+*.mqh.mq5.cache
+*.log
+*.hst
+*.dat
+
+# Strategy Tester output
+tester/*
+reports/*
+*.html
+*.xml
+*.png
+
+# Compiled Python / ML artifacts (будут позже)
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+
+# Build folder
+build/
+build/**
+
+# Editor / IDE junk
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.csv
+*.tsv
+*.txt
+
+# System
+desktop.ini

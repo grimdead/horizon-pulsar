@@ -1,0 +1,20 @@
+[project]
+name = "pulsar_engine"
+version = "0.1.0"
+description = "Horizon Quant — PULSAR Trading Engine"
+requires-python = ">=3.10"
+
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "MetaTrader5",
+  "pyyaml"
+]
+
+[tool.setuptools.packages.find]
+where = ["pulsar_engine"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
